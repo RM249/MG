@@ -1,0 +1,30 @@
+import pygame
+#import pygame_emojis
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 800
+FPS = 60
+
+CARD_WIDTH = 100
+CARD_HEIGHT = 120
+MARGIN = 20
+GRID_COLS = 4
+GRID_ROWS = 4
+
+COLOR_BG = (30, 30, 30)
+COLOR_CARD_BACK = (200, 200, 200)
+COLOR_CARD_FRONT = (50, 50, 50)
+COLOR_TEXT = (255, 255, 255)
+COLOR_MATCH = (0, 255, 0)
+COLOR_WIN_BG = (0, 100, 0)
+COLOR_HIGHLIGHT = (255, 215, 0)
+COLOR_BUTTON = (70, 130, 180)
+COLOR_BUTTON_HOVER = (100, 160, 210)
+
+FONT_NAME = 'Arial'
+FONT_CARD = 'Segoe UI Emoji'
+FONT_SIZE = 30
+FONT_LARGE = 50
+
+#SYMBOLS = ['1', '2', '3', '4', '5', '6', '7', '8']
+SYMBOLS = ['🏀', '😁', '😡', '🤡', '🎨', '⚽', '👽', '🍁']
+DB_NAME = "leaders.db"
